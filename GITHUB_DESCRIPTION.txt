@@ -1,0 +1,5 @@
+Complete automated setup for ROS2 Humble Desktop + Gazebo Garden on Windows WSL2. Includes interactive scripts, X11 GUI support, comprehensive documentation, and ready-to-use robot simulation workspace.
+
+🤖 Features: ROS2 Humble, Gazebo Garden 7.9.0, X11 GUI, Interactive menu, Robot workspace
+🎯 Perfect for: Robot simulation, ROS2 development, Gazebo modeling, WSL2 setup
+⚡ Quick start: One-command installation with menu system
