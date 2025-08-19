@@ -1,0 +1,57 @@
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Windows
+*.bat.backup
+*.ps1.backup
+
+# WSL2 specific
+*.wslconfig
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.swp
+*.swo
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Build outputs
+build/
+install/
+log/
+*.egg-info/
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.env
+
+# ROS2
+**/build/
+**/install/
+**/log/
+
+# Gazebo
+.gazebo/
+*.world~
